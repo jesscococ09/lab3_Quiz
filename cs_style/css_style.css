@@ -1,0 +1,78 @@
+body{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+    background-color: lightblue;
+}
+h1{
+    margin-bottom: 25px;
+    text-decoration: underline;
+    font-weight: bolder;
+}
+#q1{
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+.questionType{
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 20px;
+}
+#q1Output{
+    display: block;
+    margin-top: 8px;
+}
+#q2{
+    margin: 10px;
+}
+#q2Output{
+    display: block;
+    margin-top: 8px;
+}
+#q3Select{
+    margin: 10px;
+}
+#q3Output{
+    display: block;
+    margin-top: 8px;
+}
+#q4{
+    margin: 10px;
+}
+#q4Output{
+    display: block;
+    margin-top: 8px;
+}
+label{
+    margin: 5px;
+    display: inline-block;
+}
+#q5Output{
+    display: block;
+    margin-top: 8px;
+}
+button{
+    margin-top: 15px;
+    padding: 10px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: rgb(11, 11, 58);
+    color: white;
+    border: none;
+    border-radius: 5px;
+
+}
+#scoreNum{
+    display: block;
+    margin-top: 10px;
+}
+#attemptsNum{
+    display: block;
+    margin-top: 10px;
+}
+#congrastsMsg{
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
